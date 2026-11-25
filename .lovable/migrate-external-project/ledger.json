@@ -1,0 +1,103 @@
+{
+  "source": "code archive: crystalclear-main.zip",
+  "capabilities": [
+    {
+      "capability": "code",
+      "source": "React and Vite single-page business website",
+      "outcome": "Migrate all page sections, responsive navigation, products, services, FAQs, enquiry form, contact actions, SEO, and interactions into the existing TanStack app.",
+      "status": "migrate",
+      "next_action": "Implement and verify the home page."
+    },
+    {
+      "capability": "schema",
+      "source": "No application database or schema detected",
+      "outcome": "No database schema to migrate; preserve brochure content as bundled website content.",
+      "status": "absent",
+      "next_action": "None."
+    },
+    {
+      "capability": "records",
+      "source": "No database, local data store, or record export detected",
+      "outcome": "No existing application records to import.",
+      "status": "absent",
+      "next_action": "None."
+    },
+    {
+      "capability": "auth identities",
+      "source": "No authentication provider or user records detected",
+      "outcome": "No user accounts to migrate.",
+      "status": "absent",
+      "next_action": "None."
+    },
+    {
+      "capability": "authorization",
+      "source": "No roles, permissions, or access rules detected",
+      "outcome": "No authorization rules to migrate.",
+      "status": "absent",
+      "next_action": "None."
+    },
+    {
+      "capability": "uploaded file bytes",
+      "source": "Logo, icons, social preview, and RO product images bundled in the archive",
+      "outcome": "Migrate the referenced brand and product assets with the website.",
+      "status": "migrate",
+      "next_action": "Copy the source assets and verify they render in the preview."
+    },
+    {
+      "capability": "external providers",
+      "source": "User-initiated phone, WhatsApp, and email links; no provider SDK or API",
+      "outcome": "Preserve the phone, prefilled WhatsApp, and email actions; messages remain user-sent.",
+      "status": "migrate",
+      "next_action": "Verify the generated contact links in the preview."
+    },
+    {
+      "capability": "public endpoints",
+      "source": "None detected",
+      "outcome": "No public endpoints to migrate.",
+      "status": "absent",
+      "next_action": "None."
+    },
+    {
+      "capability": "callbacks",
+      "source": "None detected",
+      "outcome": "No callbacks to migrate.",
+      "status": "absent",
+      "next_action": "None."
+    },
+    {
+      "capability": "webhooks",
+      "source": "None detected",
+      "outcome": "No webhooks to migrate.",
+      "status": "absent",
+      "next_action": "None."
+    },
+    {
+      "capability": "schedules",
+      "source": "None detected",
+      "outcome": "No scheduled jobs to migrate.",
+      "status": "absent",
+      "next_action": "None."
+    },
+    {
+      "capability": "secrets",
+      "source": "No application secrets detected; the source's optional site URL was build-host metadata",
+      "outcome": "No secret values or integrations need to be requested.",
+      "status": "absent",
+      "next_action": "None."
+    },
+    {
+      "capability": "cutover",
+      "source": "Vercel-specific deployment settings; no production domain or deployment account supplied",
+      "outcome": "Create the Lovable preview; source-host deployment settings and domain cutover are not assumed.",
+      "status": "pending",
+      "next_action": "Publish and configure a production domain when the destination is chosen."
+    },
+    {
+      "capability": "verification",
+      "source": "No live provider credentials or persistent data paths required",
+      "outcome": "Verify rendered sections, product details, enquiry validation, and generated contact actions in the preview.",
+      "status": "pending",
+      "next_action": "Run browser checks after implementation; live message delivery remains user-initiated."
+    }
+  ]
+}
