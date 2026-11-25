@@ -1,5 +1,6 @@
 import { ArrowRight, MapPin, Phone } from 'lucide-react'
 import { business } from '../data/business.js'
+import aboutTechnician from '../assets/about-technician.png.asset.json'
 import Reveal from './Reveal.jsx'
 import SectionHeading from './SectionHeading.jsx'
 
@@ -10,22 +11,10 @@ export default function About() {
         <Reveal className="about__media">
           <div className="about__photo about__photo--main">
             <img
-              src="/images/products/cosmax-640.webp"
-              srcSet="/images/products/cosmax-640.webp 640w, /images/products/cosmax-1100.webp 1100w"
-              sizes="(min-width: 960px) 460px, 90vw"
-              width="640"
-              height="682"
-              alt="Wall-mounted RO water purifier with a pre-filter after installation"
-              loading="lazy"
-              decoding="async"
-            />
-          </div>
-          <div className="about__photo about__photo--float">
-            <img
-              src="/images/products/legend-installed-640.webp"
-              width="640"
-              height="898"
-              alt="RO water purifier fitted on a kitchen wall"
+              src={aboutTechnician.url}
+              width="496"
+              height="495"
+              alt="Technician servicing a wall-mounted water purifier"
               loading="lazy"
               decoding="async"
             />
