@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Keep the migrated Crystal Clear site under `src/crystal-clear` so its original sections, content, styles, and assets remain traceable.
+- Allow the imported JavaScript modules to remain JavaScript; `allowJs` lets the TanStack route reuse them without a wholesale rewrite.
+- Derive canonical and social-image URLs from HTTPS production origins, excluding preview hosts to avoid indexing temporary addresses.

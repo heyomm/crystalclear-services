@@ -5,8 +5,8 @@
       "capability": "code",
       "source": "React and Vite single-page business website",
       "outcome": "Migrate all page sections, responsive navigation, products, services, FAQs, enquiry form, contact actions, SEO, and interactions into the existing TanStack app.",
-      "status": "migrate",
-      "next_action": "Implement and verify the home page."
+      "status": "verified",
+      "next_action": "None; the home page and its core interactions passed preview checks."
     },
     {
       "capability": "schema",
@@ -40,15 +40,15 @@
       "capability": "uploaded file bytes",
       "source": "Logo, icons, social preview, and RO product images bundled in the archive",
       "outcome": "Migrate the referenced brand and product assets with the website.",
-      "status": "migrate",
-      "next_action": "Copy the source assets and verify they render in the preview."
+      "status": "verified",
+      "next_action": "None; all 16 rendered site images loaded in the preview."
     },
     {
       "capability": "external providers",
       "source": "User-initiated phone, WhatsApp, and email links; no provider SDK or API",
       "outcome": "Preserve the phone, prefilled WhatsApp, and email actions; messages remain user-sent.",
-      "status": "migrate",
-      "next_action": "Verify the generated contact links in the preview."
+      "status": "verified",
+      "next_action": "Messages remain user-sent in WhatsApp or the user's email app."
     },
     {
       "capability": "public endpoints",
@@ -86,18 +86,25 @@
       "next_action": "None."
     },
     {
+      "capability": "sitemap",
+      "source": "The source generates sitemap.xml only when a public site URL is available",
+      "outcome": "Defer sitemap generation until a real production domain is chosen; preserve the archive's existing robots.txt rules and never use the preview address.",
+      "status": "pending",
+      "next_action": "After the domain is chosen, create the sitemap and add its absolute address to robots.txt."
+    },
+    {
       "capability": "cutover",
       "source": "Vercel-specific deployment settings; no production domain or deployment account supplied",
-      "outcome": "Create the Lovable preview; source-host deployment settings and domain cutover are not assumed.",
+      "outcome": "Create the Lovable preview; production-domain cutover and source-host security headers are not assumed.",
       "status": "pending",
-      "next_action": "Publish and configure a production domain when the destination is chosen."
+      "next_action": "Choose and publish a production domain, then finalize the sitemap and required hosting headers."
     },
     {
       "capability": "verification",
       "source": "No live provider credentials or persistent data paths required",
-      "outcome": "Verify rendered sections, product details, enquiry validation, and generated contact actions in the preview.",
-      "status": "pending",
-      "next_action": "Run browser checks after implementation; live message delivery remains user-initiated."
+      "outcome": "Desktop and mobile layouts, product details, enquiry validation, contact actions, image loading, and search metadata passed local preview checks.",
+      "status": "verified",
+      "next_action": "Confirm HTTPS canonical and social tags after choosing and publishing the production domain."
     }
   ]
 }
