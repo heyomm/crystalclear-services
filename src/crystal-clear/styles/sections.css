@@ -120,7 +120,7 @@
 
 .service-card__visual {
   position: relative;
-  aspect-ratio: 2.9 / 1;
+  aspect-ratio: 2 / 1;
   overflow: hidden;
   background: var(--aqua);
 }
@@ -231,10 +231,6 @@
 @media (max-width: 559.98px) {
   .services__grid {
     grid-template-columns: 1fr;
-  }
-
-  .service-card__visual {
-    aspect-ratio: 2.5 / 1;
   }
 
   .service-card__content {
