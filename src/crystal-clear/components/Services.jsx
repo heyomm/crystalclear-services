@@ -23,6 +23,7 @@ export default function Services() {
             <Reveal as="li" key={service.id} delay={index * 80}>
               <ServiceCard
                 service={service}
+                number={index + 1}
                 onBook={() => startEnquiry({ service: service.enquiryOption })}
               />
             </Reveal>
