@@ -1,14 +1,14 @@
 // `enquiryOption` must match one of the options in src/data/enquiry.js.
-import installationPhoto from '../assets/service-installation.png.asset.json'
-import maintenancePhoto from '../assets/service-maintenance.png.asset.json'
-import filterReplacementPhoto from '../assets/service-filter-replacement.png.asset.json'
-import repairPhoto from '../assets/service-repair.png.asset.json'
+import installationPhoto from '../assets/service-installation.jpg'
+import maintenancePhoto from '../assets/service-maintenance.jpg'
+import filterReplacementPhoto from '../assets/service-filter-replacement.jpg'
+import repairPhoto from '../assets/service-repair.jpg'
 
 export const services = [
   {
     id: 'repair',
     icon: 'repair',
-    image: repairPhoto.url,
+    image: repairPhoto,
     imageAlt: 'Technician repairing a water purifier in a modern kitchen',
     title: 'RO Repairing Service',
     shortTitle: 'RO Repair',
@@ -19,7 +19,7 @@ export const services = [
   {
     id: 'filter-replacement',
     icon: 'filter',
-    image: filterReplacementPhoto.url,
+    image: filterReplacementPhoto,
     imageAlt: 'Technician replacing an RO water purifier filter',
     title: 'RO Filter Replacement Service',
     shortTitle: 'Filter Replacement',
@@ -30,7 +30,7 @@ export const services = [
   {
     id: 'maintenance',
     icon: 'maintenance',
-    image: maintenancePhoto.url,
+    image: maintenancePhoto,
     imageAlt: 'Technician performing maintenance on an RO water purifier',
     title: 'RO Maintenance Service',
     shortTitle: 'RO Maintenance',
@@ -41,7 +41,7 @@ export const services = [
   {
     id: 'installation',
     icon: 'installation',
-    image: installationPhoto.url,
+    image: installationPhoto,
     imageAlt: 'Technician installing a wall-mounted water purifier',
     title: 'RO Installation Service',
     shortTitle: 'RO Installation',

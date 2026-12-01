@@ -1,6 +1,6 @@
 import { ArrowRight, MapPin, Phone } from 'lucide-react'
 import { business } from '../data/business.js'
-import aboutTechnician from '../assets/about-technician.png.asset.json'
+import aboutTechnician from '../assets/about-technician.jpg'
 import Reveal from './Reveal.jsx'
 import SectionHeading from './SectionHeading.jsx'
 
@@ -11,7 +11,7 @@ export default function About() {
         <Reveal className="about__media">
           <div className="about__photo about__photo--main">
             <img
-              src={aboutTechnician.url}
+              src={aboutTechnician}
               width="496"
               height="495"
               alt="Technician servicing a wall-mounted water purifier"

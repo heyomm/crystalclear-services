@@ -16,8 +16,8 @@ export default function ServiceCard({ service, onBook, number }) {
         <img
           src={service.image}
           alt={service.imageAlt}
-          width="1086"
-          height="1448"
+          width="768"
+          height="1024"
           loading="lazy"
         />
         <span className="service-card__number" aria-hidden="true">
